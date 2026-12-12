@@ -1,0 +1,23 @@
+# Dades descarregades (es regeneren amb scripts/descarregar_dades.py)
+data/*.csv
+data/raw_emex/
+
+# Models, entorns i memòria cau
+hf_cache/
+envs/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets: mai al repositori
+.env
+*.key
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+# ENXANETA · entorn principal (Python 3.11, GPU NVIDIA amb CUDA)
+# PyTorch amb CUDA: instal·leu-lo primer des de https://pytorch.org (p. ex. --index-url .../cu128)
+torch
+transformers>=4.51,<5
+accelerate
+bitsandbytes
+sentencepiece
+safetensors
+faster-whisper
+sentence-transformers
+duckdb
+pandas
+numpy
+matplotlib
+soundfile
+gradio>=5
+requests
+# opcional: BACKEND=api (API compatible amb OpenAI)
+openai
