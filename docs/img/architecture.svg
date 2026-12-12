@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Poppins,Segoe UI,Arial,sans-serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <text x="40" y="52" font-size="26" font-weight="800" fill="#0a0a0a">Com un castell: <tspan fill="#fe2321">pis a pis</tspan></text>
+  <text x="40" y="80" font-size="14" fill="#5b5b5b"><tspan fill="#fe2321" font-weight="700">Vermell</tspan> = recursos del Projecte Aina · tot en local, sense internet</text>
+  <g font-size="14">
+    <rect x="230" y="110" width="440" height="62" rx="12" fill="#f4f4f4"/>
+    <circle cx="262" cy="141" r="16" fill="#fe2321"/><text x="262" y="146" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+    <text x="290" y="135" font-weight="700" fill="#0a0a0a">Resposta verificada</text>
+    <text x="290" y="157" font-size="12.5" fill="#5b5b5b">Resum (<tspan fill="#fe2321">Salamandra</tspan>) · verificador de xifres · veu (<tspan fill="#fe2321">Matxa</tspan>)</text>
+
+    <rect x="195" y="182" width="510" height="62" rx="12" fill="#f4f4f4"/>
+    <circle cx="227" cy="213" r="16" fill="#fe2321"/><text x="227" y="218" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+    <text x="255" y="207" font-weight="700" fill="#0a0a0a">Càlcul segur</text>
+    <text x="255" y="229" font-size="12.5" fill="#5b5b5b">Validador ↺ (fins a 2 reintents) · SQL només SELECT · DuckDB</text>
+
+    <rect x="150" y="254" width="610" height="62" rx="12" fill="#f4f4f4"/>
+    <circle cx="192" cy="285" r="16" fill="#fe2321"/><text x="192" y="290" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+    <text x="220" y="279" font-weight="700" fill="#0a0a0a">Comprensió</text>
+    <text x="220" y="301" font-size="12.5" fill="#5b5b5b">Analitzador de regles + RAG d'esquema (bge-m3) + intenció en JSON (<tspan fill="#fe2321">Salamandra</tspan>)</text>
+
+    <rect x="125" y="326" width="650" height="62" rx="12" fill="#f4f4f4"/>
+    <circle cx="157" cy="357" r="16" fill="#fe2321"/><text x="157" y="362" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+    <text x="185" y="351" font-weight="700" fill="#0a0a0a">Guardes</text>
+    <text x="185" y="373" font-size="12.5" fill="#5b5b5b">Injeccions, prediccions i preguntes fora d'abast → refús honest, cap xifra inventada</text>
+
+    <rect x="90" y="398" width="720" height="62" rx="12" fill="#f4f4f4"/>
+    <circle cx="122" cy="429" r="16" fill="#fe2321"/><text x="122" y="434" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+    <text x="150" y="423" font-weight="700" fill="#0a0a0a">Pregunta</text>
+    <text x="150" y="445" font-size="12.5" fill="#5b5b5b">Text o veu (<tspan fill="#fe2321">Whisper 3CatParla</tspan>) · castellà / anglès → català (<tspan fill="#fe2321">Salamandra</tspan>)</text>
+
+    <rect x="55" y="470" width="790" height="48" rx="12" fill="#ffd84a"/>
+    <text x="450" y="500" text-anchor="middle" font-weight="700" fill="#0a0a0a">Pinya · Dades oficials: Idescat EMEX + Open Data BCN (32 fitxes)</text>
+  </g>
+  <g transform="translate(820,22)"><path d="M4 0v26M14 0v30M24 0v34M34 0v26" stroke="#fe2321" stroke-width="5"/></g>
+</svg>
