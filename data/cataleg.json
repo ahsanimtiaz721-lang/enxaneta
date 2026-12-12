@@ -1,0 +1,1169 @@
+{
+ "cards": [
+  {
+   "id": "f321",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Població total",
+    "es": "Población total",
+    "en": "Total population"
+   },
+   "unit": {
+    "ca": "persones",
+    "es": "personas",
+    "en": "people"
+   },
+   "year": "2026",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=538",
+   "kw": [
+    "habitants",
+    "habitant",
+    "població",
+    "poblacio",
+    "gent",
+    "persones",
+    "viuen",
+    "veïns",
+    "habitantes",
+    "población",
+    "personas",
+    "viven",
+    "inhabitants",
+    "population",
+    "people",
+    "residents",
+    "live",
+    "poblat",
+    "poblats",
+    "poblada",
+    "poblades",
+    "poblado",
+    "poblados",
+    "populated",
+    "populous",
+    "poblacio total",
+    "població total"
+   ],
+   "twin": "habitants"
+  },
+  {
+   "id": "f318",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Homes",
+    "es": "Hombres",
+    "en": "Men"
+   },
+   "unit": {
+    "ca": "homes",
+    "es": "hombres",
+    "en": "men"
+   },
+   "year": "2026",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=538",
+   "kw": [
+    "homes",
+    "home",
+    "masculí",
+    "hombres",
+    "varones",
+    "men",
+    "male",
+    "males"
+   ],
+   "twin": "homes"
+  },
+  {
+   "id": "f320",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Dones",
+    "es": "Mujeres",
+    "en": "Women"
+   },
+   "unit": {
+    "ca": "dones",
+    "es": "mujeres",
+    "en": "women"
+   },
+   "year": "2026",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=538",
+   "kw": [
+    "dones",
+    "dona",
+    "femení",
+    "mujeres",
+    "women",
+    "female",
+    "females"
+   ],
+   "twin": "dones"
+  },
+  {
+   "id": "f262",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Densitat de població",
+    "es": "Densidad de población",
+    "en": "Population density"
+   },
+   "unit": {
+    "ca": "hab./km²",
+    "es": "hab./km²",
+    "en": "inhab./km²"
+   },
+   "year": "2026 (p)",
+   "font": "Idescat · El municipi en xifres",
+   "url": "https://www.idescat.cat/pub/?id=inddt&n=396",
+   "kw": [
+    "densitat",
+    "densidad",
+    "density",
+    "habitants per km",
+    "densely"
+   ]
+  },
+  {
+   "id": "f271",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Superfície",
+    "es": "Superficie",
+    "en": "Area"
+   },
+   "unit": {
+    "ca": "km²",
+    "es": "km²",
+    "en": "km²"
+   },
+   "year": "2026 (p)",
+   "font": "Idescat · El municipi en xifres",
+   "url": "https://www.idescat.cat/pub/?id=inddt&n=396",
+   "kw": [
+    "superfície",
+    "superficie",
+    "extensió",
+    "extensión",
+    "km2",
+    "área",
+    "area",
+    "surface"
+   ]
+  },
+  {
+   "id": "f167",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Infants de 0 a 14 anys",
+    "es": "Niños de 0 a 14 años",
+    "en": "Children aged 0-14"
+   },
+   "unit": {
+    "ca": "infants",
+    "es": "niños",
+    "en": "children"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=539",
+   "kw": [
+    "infants",
+    "nens",
+    "nenes",
+    "criatures",
+    "menors",
+    "0 a 14",
+    "niños",
+    "niñas",
+    "menores",
+    "children",
+    "kids",
+    "child"
+   ]
+  },
+  {
+   "id": "f28",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Gent gran de 65 a 84 anys",
+    "es": "Personas mayores de 65 a 84 años",
+    "en": "Older people aged 65-84"
+   },
+   "unit": {
+    "ca": "persones",
+    "es": "personas",
+    "en": "people"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=539",
+   "kw": [
+    "gent gran",
+    "grans",
+    "vells",
+    "ancians",
+    "65 a 84",
+    "mayores",
+    "ancianos",
+    "tercera edad",
+    "elderly",
+    "older people",
+    "seniors",
+    "old people"
+   ]
+  },
+  {
+   "id": "f29",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Persones de 85 anys i més",
+    "es": "Personas de 85 años y más",
+    "en": "People aged 85 and over"
+   },
+   "unit": {
+    "ca": "persones",
+    "es": "personas",
+    "en": "people"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=539",
+   "kw": [
+    "85 anys",
+    "85 años",
+    "over 85",
+    "85 and over",
+    "molt grans",
+    "centenaris"
+   ]
+  },
+  {
+   "id": "f73",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Persones nascudes a l'estranger",
+    "es": "Personas nacidas en el extranjero",
+    "en": "People born abroad"
+   },
+   "unit": {
+    "ca": "persones",
+    "es": "personas",
+    "en": "people"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=293",
+   "kw": [
+    "nascudes a l'estranger",
+    "nascuts a l'estranger",
+    "nascuts fora",
+    "immigrants",
+    "immigració",
+    "nacidos en el extranjero",
+    "inmigrantes",
+    "inmigración",
+    "born abroad",
+    "foreign-born",
+    "immigrants",
+    "abroad"
+   ]
+  },
+  {
+   "id": "f184",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Persones de nacionalitat estrangera",
+    "es": "Personas de nacionalidad extranjera",
+    "en": "Foreign nationals"
+   },
+   "unit": {
+    "ca": "persones",
+    "es": "personas",
+    "en": "people"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=479",
+   "kw": [
+    "estrangers",
+    "estrangera",
+    "estranger",
+    "nacionalitat estrangera",
+    "extranjeros",
+    "extranjera",
+    "extranjero",
+    "foreigners",
+    "foreign nationals",
+    "foreign"
+   ]
+  },
+  {
+   "id": "f187",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Naixements",
+    "es": "Nacimientos",
+    "en": "Births"
+   },
+   "unit": {
+    "ca": "naixements",
+    "es": "nacimientos",
+    "en": "births"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat. Estadística de naixements. Moviment natural de la població)",
+   "url": "https://www.idescat.cat/pub/?id=naix&n=364",
+   "kw": [
+    "naixements",
+    "neixen",
+    "nadons",
+    "bebès",
+    "nacimientos",
+    "nacen",
+    "bebés",
+    "births",
+    "babies",
+    "born"
+   ]
+  },
+  {
+   "id": "f188",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Defuncions",
+    "es": "Defunciones",
+    "en": "Deaths"
+   },
+   "unit": {
+    "ca": "defuncions",
+    "es": "defunciones",
+    "en": "deaths"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat a partir de l'INE, Estadística de defuncions. Moviment natural de la població)",
+   "url": "https://www.idescat.cat/pub/?id=def&n=365",
+   "kw": [
+    "defuncions",
+    "morts",
+    "moren",
+    "mortalitat",
+    "defunciones",
+    "muertes",
+    "fallecidos",
+    "mortalidad",
+    "deaths",
+    "died",
+    "mortality"
+   ]
+  },
+  {
+   "id": "f330",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Taxa de natalitat",
+    "es": "Tasa de natalidad",
+    "en": "Birth rate"
+   },
+   "unit": {
+    "ca": "per 1.000 habitants",
+    "es": "por 1.000 habitantes",
+    "en": "per 1,000 inhabitants"
+   },
+   "year": "2025 (p)",
+   "font": "Idescat · El municipi en xifres (Idescat. Indicadors demogràfics)",
+   "url": "https://www.idescat.cat/pub/?id=inddt",
+   "kw": [
+    "natalitat",
+    "taxa de natalitat",
+    "natalidad",
+    "tasa de natalidad",
+    "birth rate",
+    "birthrate"
+   ]
+  },
+  {
+   "id": "f242",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Atur registrat",
+    "es": "Paro registrado",
+    "en": "Registered unemployment"
+   },
+   "unit": {
+    "ca": "persones aturades (mitjana anual)",
+    "es": "personas en paro (media anual)",
+    "en": "unemployed people (annual average)"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Departament d'Empresa i Treball)",
+   "url": "https://www.idescat.cat/pub/?id=atureg&n=4299",
+   "kw": [
+    "atur",
+    "aturats",
+    "aturades",
+    "aturat",
+    "parats",
+    "sense feina",
+    "desocupats",
+    "paro",
+    "parados",
+    "desempleo",
+    "desempleados",
+    "unemployment",
+    "unemployed",
+    "jobless"
+   ]
+  },
+  {
+   "id": "f377",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Afiliats a la Seguretat Social",
+    "es": "Afiliados a la Seguridad Social",
+    "en": "Social Security affiliates"
+   },
+   "unit": {
+    "ca": "afiliats",
+    "es": "afiliados",
+    "en": "affiliates"
+   },
+   "year": "10/2026 (p)",
+   "font": "Idescat · El municipi en xifres (Idescat)",
+   "url": "https://www.idescat.cat/pub/?id=afi&n=8604",
+   "kw": [
+    "afiliats",
+    "afiliades",
+    "treballadors",
+    "ocupats",
+    "treballen",
+    "seguretat social",
+    "afiliados",
+    "trabajadores",
+    "trabajan",
+    "seguridad social",
+    "workers",
+    "employed",
+    "employment",
+    "affiliates"
+   ]
+  },
+  {
+   "id": "f376",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Pensió mitjana",
+    "es": "Pensión media",
+    "en": "Average pension"
+   },
+   "unit": {
+    "ca": "€",
+    "es": "€",
+    "en": "€"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir de l'Institut Nacional de la Seguretat Social (INSS) i de l'Institut Social de la Marina (ISM))",
+   "url": "https://www.idescat.cat/pub/?id=pens",
+   "kw": [
+    "pensió",
+    "pensions",
+    "pensionistes",
+    "jubilació",
+    "jubilats",
+    "pensión",
+    "pensiones",
+    "jubilación",
+    "jubilados",
+    "pension",
+    "pensions",
+    "retirement",
+    "pensioners"
+   ]
+  },
+  {
+   "id": "f7",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Renda de les llars per habitant",
+    "es": "Renta de los hogares por habitante",
+    "en": "Household income per inhabitant"
+   },
+   "unit": {
+    "ca": "€/habitant",
+    "es": "€/habitante",
+    "en": "€/inhabitant"
+   },
+   "year": "2023 (p)",
+   "font": "Idescat · El municipi en xifres (Idescat)",
+   "url": "https://www.idescat.cat/pub/?id=rfdbc&n=21181",
+   "kw": [
+    "renda",
+    "rics",
+    "ric",
+    "pobres",
+    "pobre",
+    "ingressos",
+    "diners",
+    "sou",
+    "renta",
+    "ingresos",
+    "ricos",
+    "dinero",
+    "income",
+    "rich",
+    "poor",
+    "wealthy",
+    "wealth",
+    "renda per habitant",
+    "renda per persona",
+    "renta por habitante",
+    "renta por persona",
+    "income per person",
+    "income per capita",
+    "income per inhabitant",
+    "household income",
+    "renta de los hogares",
+    "renda de les llars"
+   ],
+   "twin": "renda"
+  },
+  {
+   "id": "f3",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "PIB per habitant",
+    "es": "PIB por habitante",
+    "en": "GDP per inhabitant"
+   },
+   "unit": {
+    "ca": "€/habitant",
+    "es": "€/habitante",
+    "en": "€/inhabitant"
+   },
+   "year": "2024 (p)",
+   "font": "Idescat · El municipi en xifres (Idescat)",
+   "url": "https://www.idescat.cat/pub/&id=pibc&n=21925#Plegable=geo",
+   "kw": [
+    "pib per habitant",
+    "pib per càpita",
+    "pib por habitante",
+    "pib per cápita",
+    "gdp per capita",
+    "per capita",
+    "per càpita"
+   ]
+  },
+  {
+   "id": "f2",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "PIB",
+    "es": "PIB",
+    "en": "GDP"
+   },
+   "unit": {
+    "ca": "milions d'€",
+    "es": "millones de €",
+    "en": "million €"
+   },
+   "year": "2024 (p)",
+   "font": "Idescat · El municipi en xifres (Idescat)",
+   "url": "https://www.idescat.cat/pub/&id=pibc&n=21925#Plegable=geo",
+   "kw": [
+    "pib",
+    "producte interior brut",
+    "producto interior bruto",
+    "gdp",
+    "gross domestic product"
+   ]
+  },
+  {
+   "id": "f385",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Índex socioeconòmic territorial",
+    "es": "Índice socioeconómico territorial",
+    "en": "Territorial socioeconomic index"
+   },
+   "unit": {
+    "ca": "(Catalunya = 100)",
+    "es": "(Cataluña = 100)",
+    "en": "(Catalonia = 100)"
+   },
+   "year": "2024 (p)",
+   "font": "Idescat · El municipi en xifres (Idescat. Índex socioeconòmic territorial)",
+   "url": "https://www.idescat.cat/pub/?id=ist&n=14034",
+   "kw": [
+    "índex socioeconòmic",
+    "socioeconòmic",
+    "ist",
+    "índice socioeconómico",
+    "socioeconómico",
+    "socioeconomic",
+    "socio-economic"
+   ]
+  },
+  {
+   "id": "f407",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Lloguer mitjà",
+    "es": "Alquiler medio",
+    "en": "Average rent"
+   },
+   "unit": {
+    "ca": "€/mes",
+    "es": "€/mes",
+    "en": "€/month"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Incasòl)",
+   "url": "https://www.idescat.cat/pub/?id=lh&n=22999",
+   "kw": [
+    "lloguer",
+    "lloguers",
+    "arrendament",
+    "alquiler",
+    "alquileres",
+    "rent",
+    "rents",
+    "rental"
+   ]
+  },
+  {
+   "id": "f401",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Habitatges de lloguer",
+    "es": "Viviendas de alquiler",
+    "en": "Rented homes"
+   },
+   "unit": {
+    "ca": "%",
+    "es": "%",
+    "en": "%"
+   },
+   "year": "2021",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població i habitatges de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=310",
+   "kw": [
+    "habitatges de lloguer",
+    "pisos de lloguer",
+    "viuen de lloguer",
+    "viviendas de alquiler",
+    "pisos de alquiler",
+    "viven de alquiler",
+    "rented homes",
+    "renters",
+    "rented housing",
+    "renting"
+   ]
+  },
+  {
+   "id": "f389",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Població amb estudis superiors",
+    "es": "Población con estudios superiores",
+    "en": "Population with higher education"
+   },
+   "unit": {
+    "ca": "%",
+    "es": "%",
+    "en": "%"
+   },
+   "year": "2024",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Cens de població anual de l'INE)",
+   "url": "https://www.idescat.cat/pub/?id=censph&n=16719",
+   "kw": [
+    "estudis superiors",
+    "universitaris",
+    "universitat",
+    "titulats",
+    "estudios superiores",
+    "universitarios",
+    "universidad",
+    "higher education",
+    "university",
+    "graduates",
+    "degree"
+   ]
+  },
+  {
+   "id": "f19",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Turismes (cotxes)",
+    "es": "Turismos (coches)",
+    "en": "Cars"
+   },
+   "unit": {
+    "ca": "turismes",
+    "es": "turismos",
+    "en": "cars"
+   },
+   "year": "2024",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir de la DGT)",
+   "url": "https://www.idescat.cat/pub/?id=parcc&n=291",
+   "kw": [
+    "cotxes",
+    "cotxe",
+    "turismes",
+    "automòbils",
+    "coches",
+    "coche",
+    "turismos",
+    "automóviles",
+    "cars",
+    "car"
+   ]
+  },
+  {
+   "id": "f163",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Vehicles",
+    "es": "Vehículos",
+    "en": "Vehicles"
+   },
+   "unit": {
+    "ca": "vehicles",
+    "es": "vehículos",
+    "en": "vehicles"
+   },
+   "year": "2024",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir de la DGT)",
+   "url": "https://www.idescat.cat/pub/?id=parcc&n=291",
+   "kw": [
+    "vehicles",
+    "vehicle",
+    "parc de vehicles",
+    "vehículos",
+    "vehículo"
+   ]
+  },
+  {
+   "id": "f215",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": true,
+   "nom": {
+    "ca": "Hotels",
+    "es": "Hoteles",
+    "en": "Hotels"
+   },
+   "unit": {
+    "ca": "hotels",
+    "es": "hoteles",
+    "en": "hotels"
+   },
+   "year": "2025",
+   "font": "Idescat · El municipi en xifres (Idescat, a partir del Departament d'Empresa i Treball)",
+   "url": "https://www.idescat.cat/pub/?id=turall",
+   "kw": [
+    "hotels",
+    "hotel",
+    "hoteles"
+   ]
+  },
+  {
+   "id": "f368",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Recollida selectiva",
+    "es": "Recogida selectiva",
+    "en": "Separate waste collection"
+   },
+   "unit": {
+    "ca": "%",
+    "es": "%",
+    "en": "%"
+   },
+   "year": "2024",
+   "font": "Idescat · El municipi en xifres (Agència de Residus de Catalunya)",
+   "url": "https://www.idescat.cat/pub/?id=resmc&n=6997",
+   "kw": [
+    "recollida selectiva",
+    "reciclatge",
+    "reciclar",
+    "recicla",
+    "recogida selectiva",
+    "reciclaje",
+    "recycling",
+    "recycle"
+   ]
+  },
+  {
+   "id": "f149",
+   "domain": "emex",
+   "levels": [
+    "municipi",
+    "comarca",
+    "catalunya"
+   ],
+   "add": false,
+   "nom": {
+    "ca": "Participació a les eleccions municipals",
+    "es": "Participación en las elecciones municipales",
+    "en": "Turnout in municipal elections"
+   },
+   "unit": {
+    "ca": "%",
+    "es": "%",
+    "en": "%"
+   },
+   "year": "2023",
+   "font": "Idescat · El municipi en xifres (Departament d'Acció Exterior i Unió Europea)",
+   "url": "https://www.idescat.cat/pub/?id=elem&n=391",
+   "kw": [
+    "participació",
+    "vots",
+    "votar",
+    "eleccions",
+    "eleccions municipals",
+    "participación",
+    "votos",
+    "elecciones",
+    "turnout",
+    "elections",
+    "vote",
+    "voting"
+   ]
+  },
+  {
+   "id": "habitants",
+   "domain": "bcn",
+   "levels": [
+    "barri",
+    "districte"
+   ],
+   "col": "habitants",
+   "add": true,
+   "twin": "f321",
+   "nom": {
+    "ca": "Habitants (Barcelona)",
+    "es": "Habitantes (Barcelona)",
+    "en": "Inhabitants (Barcelona)"
+   },
+   "unit": {
+    "ca": "habitants",
+    "es": "habitantes",
+    "en": "inhabitants"
+   },
+   "year": "2026",
+   "font": "Open Data BCN · Padró municipal (1-1-2026)",
+   "url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/pad_mdbas_sexe",
+   "kw": [
+    "habitants",
+    "habitant",
+    "població",
+    "poblacio",
+    "gent",
+    "persones",
+    "viuen",
+    "veïns",
+    "habitantes",
+    "población",
+    "personas",
+    "viven",
+    "inhabitants",
+    "population",
+    "people",
+    "residents",
+    "live",
+    "poblat",
+    "poblats",
+    "poblada",
+    "poblades",
+    "poblado",
+    "poblados",
+    "populated",
+    "populous",
+    "poblacio total",
+    "població total"
+   ]
+  },
+  {
+   "id": "homes",
+   "domain": "bcn",
+   "levels": [
+    "barri",
+    "districte"
+   ],
+   "col": "homes",
+   "add": true,
+   "twin": "f318",
+   "nom": {
+    "ca": "Homes (Barcelona)",
+    "es": "Hombres (Barcelona)",
+    "en": "Men (Barcelona)"
+   },
+   "unit": {
+    "ca": "homes",
+    "es": "hombres",
+    "en": "men"
+   },
+   "year": "2026",
+   "font": "Open Data BCN · Padró municipal (1-1-2026)",
+   "url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/pad_mdbas_sexe",
+   "kw": [
+    "homes",
+    "home",
+    "masculí",
+    "hombres",
+    "varones",
+    "men",
+    "male",
+    "males"
+   ]
+  },
+  {
+   "id": "dones",
+   "domain": "bcn",
+   "levels": [
+    "barri",
+    "districte"
+   ],
+   "col": "dones",
+   "add": true,
+   "twin": "f320",
+   "nom": {
+    "ca": "Dones (Barcelona)",
+    "es": "Mujeres (Barcelona)",
+    "en": "Women (Barcelona)"
+   },
+   "unit": {
+    "ca": "dones",
+    "es": "mujeres",
+    "en": "women"
+   },
+   "year": "2026",
+   "font": "Open Data BCN · Padró municipal (1-1-2026)",
+   "url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/pad_mdbas_sexe",
+   "kw": [
+    "dones",
+    "dona",
+    "femení",
+    "mujeres",
+    "women",
+    "female",
+    "females"
+   ]
+  },
+  {
+   "id": "renda",
+   "domain": "bcn",
+   "levels": [
+    "barri",
+    "districte"
+   ],
+   "col": "renda_euros_persona",
+   "add": false,
+   "twin": "f7",
+   "nom": {
+    "ca": "Renda per persona (Barcelona)",
+    "es": "Renta por persona (Barcelona)",
+    "en": "Income per person (Barcelona)"
+   },
+   "unit": {
+    "ca": "€/persona/any",
+    "es": "€/persona/año",
+    "en": "€/person/year"
+   },
+   "year": "2023",
+   "font": "Open Data BCN · Renda disponible de les llars (2023), mitjana de les seccions censals",
+   "url": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/renda-disponible-llars-bcn",
+   "kw": [
+    "renda",
+    "rics",
+    "ric",
+    "pobres",
+    "pobre",
+    "ingressos",
+    "diners",
+    "sou",
+    "renta",
+    "ingresos",
+    "ricos",
+    "dinero",
+    "income",
+    "rich",
+    "poor",
+    "wealthy",
+    "wealth",
+    "renda per habitant",
+    "renda per persona",
+    "renta por habitante",
+    "renta por persona",
+    "income per person",
+    "income per capita",
+    "income per inhabitant",
+    "household income",
+    "renta de los hogares",
+    "renda de les llars"
+   ]
+  }
+ ]
+}
